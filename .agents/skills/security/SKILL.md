@@ -4,6 +4,7 @@ description: Skill consultiva para auditoria de segurança em aplicações web, 
 license: MIT
 metadata:
   version: "1.0.0"
+  author: "Nelson Seixas"
   category: "Security & AppSec Audit"
   mode: "read_only_advisory"
   scope:
